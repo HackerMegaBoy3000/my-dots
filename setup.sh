@@ -3,7 +3,7 @@
 echo "Оновлюю систему та завантажую базові пакети..."
 sudo pacman -Syu --noconfirm
 sudo pacman -S --noconfirm --needed \
-    git base-devel curl wget links \
+    git base-devel curl wget \
     zsh tmux nano vim neovim flatpak \
     pipewire pipewire-pulse wireplumber
 \
