@@ -5,7 +5,7 @@ sudo pacman -Syu --noconfirm
 sudo pacman -S --noconfirm --needed \
     git base-devel curl wget links \
     zsh tmux nano vim neovim flatpak \
-    pipewire pipewire-pulse wirepumber
+    pipewire pipewire-pulse wireplumber
 \
     networkmanager openssh
 
