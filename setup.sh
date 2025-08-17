@@ -32,7 +32,7 @@ sudo pacman -S pycharm-community-edition vscode
 sudo pacman -S gnome gnome-shell
 sudo pacman -S virtualbox virtualbox-host-dkms linux-headers
 
-yay -S --noconfirm \
+ paru -S --noconfirm \
     qbittorrent discord gameconqueror \
     firefox spotify obs-studio telegram-desktop \
     neofetch fastfetch htop cava cmatrix pipes.sh nyancat \
